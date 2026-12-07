@@ -1235,7 +1235,7 @@ const PRESETS = {
 };
 
 // If exported as standalone HTML, EMBEDDED_PROJECT will be injected here automatically!
-let project = window.__EMBEDDED_PROJECT__ ? JSON.parse(JSON.stringify(window.__EMBEDDED_PROJECT__)) : PRESETS.cora();
+let project = window.__EMBEDDED_PROJECT__ ? JSON.parse(JSON.stringify(window.__EMBEDDED_PROJECT__)) : PRESETS.a310();
 if (!project.images) project.images = { bannerUrl: null, bannerRepeat: 11.2, gateUrl: null, plan2dUrl: null, plan2dWidth: 120 };
 let loadedImgs = { banner: null, gate: null, plan2d: null, persp: null };
 let dxfUnderlay = { lines: [], polys: [], circles: [] };
